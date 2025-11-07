@@ -42,27 +42,27 @@ function CompraComponent({onCreateEntrada=()=>{}}) {
 
   return (
     <>
-        <div>
+        <div className='m-3'>
             <Dropdown value={dia} onChange={(e) => setDia(e.value)} options={dias} optionLabel="name" 
                 placeholder="Selecciona el dia" className="w-full md:w-14rem" />
         </div>
-        <div>
+        <div className='m-3'>
             <SelectButton value={pago} onChange={(e) => setPago(e.value)} options={metodos} />
         </div>
-        <div>
+        <div className='m-3'>
             <InputNumber maxFractionDigits={0} min={1} max={151} allowEmpty={false} value={numero} onValueChange={(e) => setNumero(e.value)} showButtons buttonLayout="vertical" style={{ width: '4rem' }} 
                 decrementButtonClassName="p-button-danger" incrementButtonClassName="p-button-danger" incrementButtonIcon="pi pi-plus" decrementButtonIcon="pi pi-minus" />
         </div>
-        <div>
+        <div className='m-3'>
             <FloatLabel>
                 <InputText id="ciudad" value={ciudad} onChange={(e) => setCiudad(e.target.value)} />
                 <label htmlFor="ciudad">Ciudad</label>
             </FloatLabel>
         </div>
-        <div>
+        <div className='m-3'>
             <ListBox value={pelicula} onChange={(e) => setPelicula(e.value)} options={peliculas} optionLabel="name" className="w-full md:w-14rem" />
         </div>
-        <div>
+        <div className='m-3'>
             <Button onClick={handleClick} label='Comprar' icon="pi pi-shopping-bag" severity="info" rounded></Button>
         </div>
     </>
