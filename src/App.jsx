@@ -1,11 +1,11 @@
-import { Button } from 'primereact/button';
+import SansamartContainer from "./containers/sansamartContainer";
+
 
 function App() {
 
   return (
     <>
-    <h1>Proyecto base</h1>
-    <Button label="Warning" severity="warning" rounded></Button>
+      <SansamartContainer></SansamartContainer>
     </>
   )
 }
